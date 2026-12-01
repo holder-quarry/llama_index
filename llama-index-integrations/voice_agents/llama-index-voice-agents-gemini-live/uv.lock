@@ -1953,7 +1953,7 @@ wheels = [
 
 [[package]]
 name = "llama-index-core"
-version = "0.14.26"
+version = "0.14.27"
 source = { directory = "../../../llama-index-core" }
 dependencies = [
     { name = "aiohttp" },
